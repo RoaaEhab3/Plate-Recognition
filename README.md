@@ -22,3 +22,5 @@ Clone the repository:
 
 ```bash
 git clone https://github.com/yourusername/license-plate-recognition.git
+
+the test video link https://www.pexels.com/video/traffic-flow-in-the-highway-2103099/
