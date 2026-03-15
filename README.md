@@ -21,6 +21,7 @@ The system uses computer vision techniques to locate the license plate and appli
 Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/license-plate-recognition.git
+[git clone https://github.com/yourusername/license-plate-recognition.git](https://github.com/RoaaEhab3/Plate-Recognition.git)
 
+```
 the test video link https://www.pexels.com/video/traffic-flow-in-the-highway-2103099/
